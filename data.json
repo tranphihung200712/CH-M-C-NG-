@@ -1,7 +1,7 @@
 {
   "app": "fnb_payroll_app_v1",
   "version": 2,
-  "updatedAt": "2026-12-20T17:51:24.530Z",
+  "updatedAt": "2026-12-20T17:51:32.149Z",
   "data": {
     "settings": {
       "employeeName": "",
@@ -64,6 +64,11 @@
             "hours": "8",
             "mult": "",
             "note": "14-22h"
+          },
+          "23": {
+            "hours": "8",
+            "mult": "",
+            "note": ""
           }
         },
         "bonus": null,
