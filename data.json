@@ -1,7 +1,7 @@
 {
   "app": "fnb_payroll_app_v1",
   "version": 2,
-  "updatedAt": "2026-12-20T17:43:16.597Z",
+  "updatedAt": "2026-12-20T17:47:44.400Z",
   "data": {
     "settings": {
       "employeeName": "",
@@ -17,6 +17,18 @@
         3
       ]
     },
-    "months": {}
+    "months": {
+      "2026-12": {
+        "days": {
+          "7": {
+            "hours": "8",
+            "mult": "",
+            "note": ""
+          }
+        },
+        "bonus": null,
+        "deduction": null
+      }
+    }
   }
 }
