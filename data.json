@@ -1,0 +1,22 @@
+{
+  "app": "fnb_payroll_app_v1",
+  "version": 2,
+  "updatedAt": "2026-12-20T17:43:16.597Z",
+  "data": {
+    "settings": {
+      "employeeName": "",
+      "storeName": "F&B",
+      "baseRate": 30000,
+      "defaultAllowancePerDay": 0,
+      "defaultBonus": 0,
+      "defaultDeduction": 0,
+      "multipliers": [
+        1,
+        1.5,
+        2,
+        3
+      ]
+    },
+    "months": {}
+  }
+}
