@@ -1,11 +1,11 @@
 {
   "app": "fnb_payroll_app_v1",
   "version": 2,
-  "updatedAt": "2026-12-20T17:52:30.478Z",
+  "updatedAt": "2026-12-20T17:55:24.650Z",
   "data": {
     "settings": {
-      "employeeName": "",
-      "storeName": "F&B",
+      "employeeName": "Trần Phi Hùng",
+      "storeName": "F&B. LOA LOA SHOW",
       "baseRate": 30000,
       "defaultAllowancePerDay": 0,
       "defaultBonus": 0,
