@@ -1,7 +1,7 @@
 {
   "app": "fnb_payroll_app_v1",
   "version": 2,
-  "updatedAt": "2026-12-22T15:48:45.824Z",
+  "updatedAt": "2026-12-22T15:49:09.594Z",
   "data": {
     "settings": {
       "employeeName": "Trần Phi Hùng",
@@ -94,6 +94,17 @@
             "hours": "8",
             "mult": "",
             "note": "14h-"
+          }
+        },
+        "bonus": null,
+        "deduction": null
+      },
+      "2027-01": {
+        "days": {
+          "1": {
+            "hours": "8",
+            "mult": "",
+            "note": "1"
           }
         },
         "bonus": null,
