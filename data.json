@@ -1,7 +1,7 @@
 {
   "app": "fnb_payroll_app_v1",
   "version": 2,
-  "updatedAt": "2026-12-22T16:48:22.818Z",
+  "updatedAt": "2026-12-22T16:48:31.526Z",
   "data": {
     "settings": {
       "employeeName": "Trần Phi Hùng",
@@ -9,7 +9,7 @@
       "baseRate": 30000,
       "defaultAllowancePerDay": 0,
       "defaultBonus": 0,
-      "defaultDeduction": 100000,
+      "defaultDeduction": 0,
       "multipliers": [
         1,
         1.5,
